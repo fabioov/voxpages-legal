@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoxPages Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--fg:#1b1b1f;--bg:#fbfaf7;--mut:#5f6368;--ac:#1f5f8b;--line:#dcd8cf}
+@media(prefers-color-scheme:dark){:root{--fg:#ececf0;--bg:#16161a;--mut:#a0a4ab;--ac:#8cc4ee;--line:#34343b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;padding:.9rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+h1{font-size:1.7rem;line-height:1.25;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .4rem}
+p{margin:.6rem 0}ul{padding-left:1.3rem}li{margin:.3rem 0}
+a{color:var(--ac)}.mut{color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="terms.html">Terms of Use</a> <a href="privacidade.html">Português</a></nav>
+<h1>VoxPages Privacy Policy</h1>
+<p>Last updated: 21/12/2026</p>
+<p>VoxPages is a free app for tracking your reading. This policy explains what data the app uses, why, who holds it, and how you control it. In short: <strong>your data is yours, it stays on your device, and it only goes to the cloud if you create an account.</strong></p>
+<h2>1. Who we are</h2>
+<p>VoxPages is made by Fabio Santos, an independent developer in Brazil, who is the controller of the data processed for the optional account (LGPD, Brazilian Law 13,709/2018). Contact: <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a>.</p>
+<h2>2. The summary</h2>
+<ul>
+<li><strong>Without an account</strong>, nothing from your library leaves your device. The whole app works offline, except searching the book catalog.</li>
+<li><strong>With an account</strong>, your library is stored in the cloud so it syncs between devices and is not lost.</li>
+<li>VoxPages <strong>does not track</strong> you, has <strong>no advertising</strong>, does not sell or share your data, and uses no usage-analytics tools.</li>
+<li>Your <strong>reviews and excerpts are private</strong>: nobody else sees them, and they are not used for statistics, recommendations, or to train any system.</li>
+</ul>
+<h2>3. Data that stays only on your device</h2>
+<p>Books, readings, pages, goals, shelves, reviews, excerpts, loans, and settings are stored in a database on the device itself. This is true with or without an account. Photos you take (a book cover or a page to copy an excerpt) stay on your device: the text of the page is recognized <strong>on your device</strong>, and the photo is discarded afterwards.</p>
+<h2>4. Data sent to the cloud (only with an account)</h2>
+<p>If you sign in with Apple or Google, we send and store:</p>
+<ul>
+<li><strong>Account data:</strong> the email and name that Apple or Google provide (Apple may hide your email) and a user identifier. We never have access to your Apple or Google password.</li>
+<li><strong>Your library:</strong> books, shelves, readings and page records, excerpts, reviews, goals, and loans (including the name you type for the person who borrowed a book).</li>
+<li><strong>A device ID:</strong> a random code that identifies which device each record came from, so syncing does not duplicate anything. It is not the advertising identifier and cannot be used to track you.</li>
+</ul>
+<p>This data is used <strong>only to make the app work</strong>: to sync, store in the cloud, and restore. The legal basis is performing the service you asked for when you created the account (LGPD, art. 7, V).</p>
+<p>Who stores it: we use <strong>Supabase</strong> as our database and sign-in provider. Its servers may be outside Brazil, which is an international data transfer made to provide the service (LGPD, art. 33). Access is protected by row-level rules: each account can only read and change its own data.</p>
+<h2>5. Book search and covers</h2>
+<p>To find a book, the app sends <strong>only the ISBN, or the title and author</strong> you searched for. Nothing about you, your account, or your library goes with it. Lookups go through these services:</p>
+<ul>
+<li><strong>Hardcover</strong>, through our own server function. The access key stays only on the server. To limit abuse, the function uses the network address (IP) only in memory, for a few moments, and does not store it.</li>
+<li><strong>Open Library</strong> and <strong>BrasilAPI</strong>, for book data and covers by ISBN.</li>
+<li><strong>Goodreads</strong>, only its public cover search (autocomplete), without login and without any data about you, and only when covers are missing. This is an unofficial use.</li>
+</ul>
+<p>As with any internet request, these services can see your device's network address, and their own privacy rules apply to those requests. In Settings, <strong>"Buscar capas que faltam na internet"</strong> (look up missing covers online) turns off the external cover search.</p>
+<h2>6. What we do not do</h2>
+<ul>
+<li>We use no advertising, no third-party trackers, no usage-analytics tools, and no advertising identifier. VoxPages does not track you across apps or websites.</li>
+<li>We do not sell or share data with third parties for commercial purposes.</li>
+<li>We do not send photos, reviews, or excerpts to any recognition service: the text in a photo is read on your device.</li>
+<li>We never ask for or store your Skoob or Goodreads passwords. Import only reads the file you choose.</li>
+</ul>
+<h2>7. Device permissions</h2>
+<ul>
+<li><strong>Camera:</strong> to scan a book's barcode and to photograph a cover or a page. Photos stay on your device.</li>
+<li><strong>Notifications:</strong> for the reading reminder, which you turn on and off. It is a local notification created on the device itself.</li>
+<li><strong>Widget:</strong> shows your data on the device's screen. It sends nothing out.</li>
+</ul>
+<h2>8. Backups and how long we keep data</h2>
+<p>To prevent loss, we make an <strong>encrypted backup</strong> of the cloud database, kept for <strong>30 days</strong> and then deleted. The key that opens the backup is held only by the developer. Backups never go to a code repository.</p>
+<ul>
+<li>Your data stays in the cloud as long as the account exists.</li>
+<li>When you <strong>delete your account</strong>, your data is deleted from the cloud immediately. Backup copies expire within 30 days, and a deleted account is not restored.</li>
+<li>The data on your device remains yours: delete the app to remove it.</li>
+</ul>
+<h2>9. Your rights</h2>
+<p>Under the LGPD (art. 18) you can confirm that we process your data, access, correct, port, and delete it, and withdraw consent. In practice:</p>
+<ul>
+<li><strong>Access and take with you:</strong> use <strong>Exportar meus livros</strong> (export my books) in Settings: a CSV file with your books and another with your excerpts.</li>
+<li><strong>Correct:</strong> edit directly in the app.</li>
+<li><strong>Delete:</strong> use <strong>Excluir conta</strong> (delete account) in Account; it needs internet. This deletes your data from the cloud, and your books stay on the device. You can delete your account at any time.</li>
+<li><strong>Anything else:</strong> write to <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a>. We reply within the time the law requires.</li>
+</ul>
+<p>You may also complain to Brazil's National Data Protection Authority (ANPD).</p>
+<h2>10. Security</h2>
+<p>The connection to the cloud is encrypted (HTTPS). Each account can only access its own data, the app holds no server secrets, and your session is kept in the device's secure storage. No system is 100% secure; if an incident affects you, we will tell you as the law requires.</p>
+<h2>11. Children</h2>
+<p>VoxPages is not directed at children under 13, and we do not knowingly collect their data. If you believe a child created an account, write to <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a> and we will delete it.</p>
+<h2>12. Changes to this policy</h2>
+<p>If we change this policy, we will publish the new version at this address, with the date at the top, and tell you in the app when the change is significant.</p>
+<h2>13. Contact</h2>
+<p>Questions, requests, or complaints about privacy: <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a>.</p>
+</main>
+</body>
+</html>
