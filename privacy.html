@@ -21,73 +21,95 @@ a{color:var(--ac)}.mut{color:var(--mut)}
 <main>
 <nav><a href="terms.html">Terms of Use</a> <a href="privacidade.html">Português</a></nav>
 <h1>VoxPages Privacy Policy</h1>
-<p>Last updated: 21/12/2026</p>
-<p>VoxPages is a free app for tracking your reading. This policy explains what data the app uses, why, who holds it, and how you control it. In short: <strong>your data is yours, it stays on your device, and it only goes to the cloud if you create an account.</strong></p>
-<h2>1. Who we are</h2>
-<p>VoxPages is made by Fabio Santos, an independent developer in Brazil, who is the controller of the data processed for the optional account (LGPD, Brazilian Law 13,709/2018). Contact: <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a>.</p>
+<p>Last updated: 22/12/2026</p>
+<p>This Policy sets out the rules for processing the personal data of VoxPages USERS, under the Brazilian General Data Protection Law (Law No. 13,709/2018, "LGPD") and other applicable laws. In short: <strong>your data stays on your device and goes to the cloud only if you create an account, which is optional.</strong> By creating the account you confirm that you have read and agree to this Policy.</p>
+<h2>1. Glossary</h2>
+<ul>
+<li><strong>Account:</strong> the optional sign-up, made with Apple or Google, that lets you sync and store your library in the cloud.</li>
+<li><strong>Personal Data:</strong> information relating to an identified or identifiable natural person, such as name, email, and identifiers.</li>
+<li><strong>Data Protection Officer (DPO):</strong> the person appointed to act as the point of contact between FS SOLUTIONS LTDA, USERS, and Brazil's National Data Protection Authority (ANPD).</li>
+<li><strong>FS SOLUTIONS LTDA:</strong> the legal entity responsible for operating and providing VoxPages, registered under CNPJ 46.858.748/0001-20, the controller of the data processed for the Account.</li>
+<li><strong>VoxPages:</strong> the free reading-tracker app for iPhone.</li>
+<li><strong>USER:</strong> the person who uses VoxPages.</li>
+<li><strong>Applicable Law:</strong> the LGPD and the other rules that apply to the service. For USERS in the European Economic Area, also the General Data Protection Regulation (GDPR).</li>
+</ul>
 <h2>2. The summary</h2>
 <ul>
 <li><strong>Without an account</strong>, nothing from your library leaves your device. The whole app works offline, except searching the book catalog.</li>
 <li><strong>With an account</strong>, your library is stored in the cloud so it syncs between devices and is not lost.</li>
-<li>VoxPages <strong>does not track</strong> you, has <strong>no advertising</strong>, does not sell or share your data, and uses no usage-analytics tools.</li>
+<li>VoxPages <strong>does not track</strong> you: it has no advertising, uses no cookies or usage-analytics tools, and does not record your clicks, the screens you open, or your location.</li>
+<li>We do not ask for or keep identity documents, address, date of birth, phone number, or payment data. The app is free.</li>
 <li>Your <strong>reviews and excerpts are private</strong>: nobody else sees them, and they are not used for statistics, recommendations, or to train any system.</li>
 </ul>
 <h2>3. Data that stays only on your device</h2>
-<p>Books, readings, pages, goals, shelves, reviews, excerpts, loans, and settings are stored in a database on the device itself. This is true with or without an account. Photos you take (a book cover or a page to copy an excerpt) stay on your device: the text of the page is recognized <strong>on your device</strong>, and the photo is discarded afterwards.</p>
-<h2>4. Data sent to the cloud (only with an account)</h2>
-<p>If you sign in with Apple or Google, we send and store:</p>
+<p>Books, readings, pages, goals, shelves, reviews, excerpts, loans, and settings are stored in a database on the device itself, with or without an account. Photos you take (a cover or a page) stay on your device: the text of the page is recognized <strong>on your device</strong>, and the photo is discarded afterwards. The reading reminder and the widget work on the device and send nothing out.</p>
+<h2>4. Data collected (only with an account)</h2>
+<p>If you sign in with Apple or Google, FS SOLUTIONS LTDA collects and stores:</p>
 <ul>
 <li><strong>Account data:</strong> the email and name that Apple or Google provide (Apple may hide your email) and a user identifier. We never have access to your Apple or Google password.</li>
-<li><strong>Your library:</strong> books, shelves, readings and page records, excerpts, reviews, goals, and loans (including the name you type for the person who borrowed a book).</li>
+<li><strong>Your library:</strong> books, shelves, readings and page records, excerpts, reviews, goals, and loans.</li>
+<li><strong>Third-party data you type</strong>, such as the name of the person who borrowed a book. You are responsible for having the right to record that information.</li>
 <li><strong>A device ID:</strong> a random code that identifies which device each record came from, so syncing does not duplicate anything. It is not the advertising identifier and cannot be used to track you.</li>
 </ul>
-<p>This data is used <strong>only to make the app work</strong>: to sync, store in the cloud, and restore. The legal basis is performing the service you asked for when you created the account (LGPD, art. 7, V).</p>
-<p>Who stores it: we use <strong>Supabase</strong> as our database and sign-in provider. Its servers may be outside Brazil, which is an international data transfer made to provide the service (LGPD, art. 33). Access is protected by row-level rules: each account can only read and change its own data.</p>
-<h2>5. Book search and covers</h2>
-<p>To find a book, the app sends <strong>only the ISBN, or the title and author</strong> you searched for. Nothing about you, your account, or your library goes with it. Lookups go through these services:</p>
+<p>The books you record may indirectly suggest personal beliefs. We treat everything as private and do not use it to build a profile.</p>
+<p><strong>Technical logs:</strong> the infrastructure providers described in section 5 may keep technical access logs, such as the IP address, for the time and security purposes set out in their own policies. FS SOLUTIONS LTDA does not use these logs to analyze your behavior. The catalog function uses the IP address only in memory, for moments, to limit abuse, and does not store it.</p>
+<h2>5. Third-party services and APIs</h2>
+<p>VoxPages uses the services below. Each has its own privacy policy, which applies to what it receives.</p>
 <ul>
-<li><strong>Hardcover</strong>, through our own server function. The access key stays only on the server. To limit abuse, the function uses the network address (IP) only in memory, for a few moments, and does not store it.</li>
-<li><strong>Open Library</strong> and <strong>BrasilAPI</strong>, for book data and covers by ISBN.</li>
-<li><strong>Goodreads</strong>, only its public cover search (autocomplete), without login and without any data about you, and only when covers are missing. This is an unofficial use.</li>
+<li><strong>Supabase:</strong> database and sign-in for the Account. The production database is in São Paulo, Brazil. Each account can only read and change its own data.</li>
+<li><strong>Apple and Google:</strong> sign-in with your account. We receive the email, the name, and an identifier, never the password.</li>
+<li><strong>GitHub:</strong> stores the encrypted backups (section 8) and hosts the pages of this Policy and of the Terms.</li>
+<li><strong>Hardcover:</strong> book catalog, queried through our own server function. The access key stays only on the server.</li>
+<li><strong>Open Library and BrasilAPI:</strong> book data and covers by ISBN.</li>
+<li><strong>Goodreads:</strong> only its public cover search (autocomplete), without login and without any data about you, when covers are missing. This is an unofficial use.</li>
 </ul>
-<p>As with any internet request, these services can see your device's network address, and their own privacy rules apply to those requests. In Settings, <strong>"Buscar capas que faltam na internet"</strong> (look up missing covers online) turns off the external cover search.</p>
-<h2>6. What we do not do</h2>
+<p>In catalog and cover lookups, the app sends <strong>only the ISBN, or the title and author</strong> you asked for. Nothing about your account, your library, or you goes with it. As with any internet request, these services can see the device's network address. In Settings, <strong>"Buscar capas que faltam na internet"</strong> (look up missing covers online) turns off the external cover search.</p>
+<p>Apple may give FS SOLUTIONS LTDA aggregated download and crash reports if you allow sharing with developers in your iPhone settings. We do not receive data that identifies you.</p>
+<h2>6. Purposes and legal bases</h2>
+<p>We use Account data <strong>only to make the app work</strong>:</p>
 <ul>
-<li>We use no advertising, no third-party trackers, no usage-analytics tools, and no advertising identifier. VoxPages does not track you across apps or websites.</li>
-<li>We do not sell or share data with third parties for commercial purposes.</li>
-<li>We do not send photos, reviews, or excerpts to any recognition service: the text in a photo is read on your device.</li>
-<li>We never ask for or store your Skoob or Goodreads passwords. Import only reads the file you choose.</li>
+<li><strong>Identify, authenticate, and authorize</strong> access to your Account, and <strong>sync, store, and restore</strong> your library. Legal basis: performance of a contract (art. 7, V, LGPD).</li>
+<li><strong>Answer requests and questions</strong> and provide support. Legal basis: performance of a contract (art. 7, V).</li>
+<li><strong>Security, and prevention of abuse and fraud</strong>, and protection of the service. Legal basis: legitimate interest (art. 7, IX), respecting purpose, necessity, and your expectations.</li>
+<li><strong>Comply with a legal obligation or court order</strong>, and defend rights in proceedings. Legal basis: compliance with a legal or regulatory obligation (art. 7, II) and regular exercise of rights (art. 7, VI).</li>
 </ul>
-<h2>7. Device permissions</h2>
+<p>We do not use your data for advertising, marketing, profiling, database enrichment, or to sell or hand it to third parties. If that ever changes, we will ask for your consent first.</p>
+<h2>7. Sharing and international transfer</h2>
+<p>Data is accessed only by authorized people at FS SOLUTIONS LTDA, on a need-to-know basis and under a duty of confidentiality, and by the providers in section 5, to the extent of the service. We do not sell data. We may share data with authorities when the law requires it.</p>
+<p>Part of this processing involves entities outside Brazil: GitHub stores the encrypted backups, and the catalog and sign-in services (Hardcover, Open Library, Goodreads, Apple, Google) operate abroad, including in the United States. In these cases, FS SOLUTIONS LTDA adopts protective mechanisms, such as standard contractual clauses and technical security measures, in line with the LGPD. When data originating from the European Economic Area is transferred to a country not recognized as providing an adequate level of protection, we use the European Commission's standard contractual clauses.</p>
+<h2>8. Storage, backups, and retention</h2>
+<p>Data is kept in a secure, controlled environment. To prevent loss, we make an <strong>encrypted backup</strong> of the cloud database, kept for <strong>30 days</strong> and then deleted. The key that opens the backup is held only by the person in charge. Backups never go to a code repository.</p>
 <ul>
-<li><strong>Camera:</strong> to scan a book's barcode and to photograph a cover or a page. Photos stay on your device.</li>
-<li><strong>Notifications:</strong> for the reading reminder, which you turn on and off. It is a local notification created on the device itself.</li>
-<li><strong>Widget:</strong> shows your data on the device's screen. It sends nothing out.</li>
-</ul>
-<h2>8. Backups and how long we keep data</h2>
-<p>To prevent loss, we make an <strong>encrypted backup</strong> of the cloud database, kept for <strong>30 days</strong> and then deleted. The key that opens the backup is held only by the developer. Backups never go to a code repository.</p>
-<ul>
-<li>Your data stays in the cloud as long as the account exists.</li>
-<li>When you <strong>delete your account</strong>, your data is deleted from the cloud immediately. Backup copies expire within 30 days, and a deleted account is not restored.</li>
+<li>Your data stays in the cloud as long as the Account exists.</li>
+<li>Unless a legal obligation or the need to preserve rights applies, we do not keep it after deletion. Backup copies expire within 30 days, and a deleted account is not restored.</li>
 <li>The data on your device remains yours: delete the app to remove it.</li>
 </ul>
-<h2>9. Your rights</h2>
-<p>Under the LGPD (art. 18) you can confirm that we process your data, access, correct, port, and delete it, and withdraw consent. In practice:</p>
+<h2>9. Deleting data</h2>
+<p>You can delete your Account and your cloud data at any time, in the app itself: <strong>Account, Delete account</strong>, and follow the steps (it needs internet). Deletion immediately removes your books, readings, excerpts, shelves, goals, and sign-in data from the cloud, and <strong>cannot be undone</strong>. Your books stay on the device. The rights of access, correction, and deletion under the LGPD can also be exercised through the contact in section 14, subject to legal deadlines and mandatory-retention cases.</p>
+<h2>10. Data subject rights</h2>
+<p>Under the LGPD (art. 18) you may, as applicable:</p>
 <ul>
-<li><strong>Access and take with you:</strong> use <strong>Exportar meus livros</strong> (export my books) in Settings: a CSV file with your books and another with your excerpts.</li>
-<li><strong>Correct:</strong> edit directly in the app.</li>
-<li><strong>Delete:</strong> use <strong>Excluir conta</strong> (delete account) in Account; it needs internet. This deletes your data from the cloud, and your books stay on the device. You can delete your account at any time.</li>
-<li><strong>Anything else:</strong> write to <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a>. We reply within the time the law requires.</li>
+<li>confirm that we process your data and <strong>access it</strong>; to take it with you, use <strong>Exportar meus livros</strong> (export my books) in Settings (a CSV file with your books and another with your excerpts);</li>
+<li><strong>correct</strong> incomplete, inaccurate, or outdated data (edit in the app);</li>
+<li>request <strong>anonymization, blocking, or deletion</strong> of unnecessary data or data processed in breach of the law;</li>
+<li>request <strong>portability</strong> of your data;</li>
+<li><strong>object</strong> to processing, and <strong>withdraw consent</strong>, where consent is the legal basis;</li>
+<li>be <strong>informed</strong> about whom we share data with (section 5);</li>
+<li>file a <strong>complaint with the ANPD</strong>.</li>
 </ul>
-<p>You may also complain to Brazil's National Data Protection Authority (ANPD).</p>
-<h2>10. Security</h2>
-<p>The connection to the cloud is encrypted (HTTPS). Each account can only access its own data, the app holds no server secrets, and your session is kept in the device's secure storage. No system is 100% secure; if an incident affects you, we will tell you as the law requires.</p>
-<h2>11. Children</h2>
-<p>VoxPages is not directed at children under 13, and we do not knowingly collect their data. If you believe a child created an account, write to <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a> and we will delete it.</p>
-<h2>12. Changes to this policy</h2>
-<p>If we change this policy, we will publish the new version at this address, with the date at the top, and tell you in the app when the change is significant.</p>
-<h2>13. Contact</h2>
-<p>Questions, requests, or complaints about privacy: <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a>.</p>
+<p>To exercise any right, write to the contact in section 14. We may ask you to prove your identity. We reply within the time the law requires.</p>
+<h2>11. Security</h2>
+<p>The connection to the cloud is encrypted (HTTPS). Each account can only access its own data, the app holds no server secrets, and your session is kept in the device's secure storage. No system is infallible. If a security incident could cause you significant risk or harm, we will notify you and the ANPD as the law requires, and you should tell us if you suspect improper access to your Apple or Google account. The USER is responsible for safeguarding the credentials of those accounts.</p>
+<h2>12. Children and teenagers</h2>
+<p>VoxPages is not directed at children (under 12) and we do not knowingly collect their data. Teenagers should create the Account only with the knowledge and permission of a parent or guardian. If you believe a child created an Account, write to the contact in section 14 and we will delete it.</p>
+<h2>13. Changes to this Policy</h2>
+<p>We may update this Policy, for example to comply with a law. We will publish the new version at this address, with the date at the top, and tell you in the app when the change is significant. If we start collecting data other than what is listed here, we will tell you first and, when the law requires it, ask for your consent.</p>
+<h2>14. Contact and Data Protection Officer</h2>
+<ul>
+<li><strong>Responsible entity:</strong> FS SOLUTIONS LTDA, CNPJ 46.858.748/0001-20.</li>
+<li><strong>Data Protection Officer (DPO):</strong> Fabio Santos.</li>
+<li><strong>Email for privacy questions, requests, and complaints:</strong> <a href="mailto:fabioov@gmail.com">fabioov@gmail.com</a>.</li>
+</ul>
 </main>
 </body>
 </html>
