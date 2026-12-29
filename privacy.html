@@ -21,7 +21,7 @@ a{color:var(--ac)}.mut{color:var(--mut)}
 <main>
 <nav><a href="terms.html">Terms of Use</a> <a href="privacidade.html">Português</a></nav>
 <h1>VoxPages Privacy Policy</h1>
-<p>Last updated: 28/12/2026</p>
+<p>Last updated: 29/12/2026</p>
 <p>This Policy sets out the rules for processing the personal data of VoxPages USERS, under the Brazilian General Data Protection Law (Law No. 13,709/2018, "LGPD") and other applicable laws. In short: <strong>your data stays on your device and goes to the cloud only if you create an account, which is optional.</strong> By creating the account you confirm that you have read and agree to this Policy.</p>
 <h2>1. Glossary</h2>
 <ul>
@@ -29,7 +29,7 @@ a{color:var(--ac)}.mut{color:var(--mut)}
 <li><strong>Personal Data:</strong> information relating to an identified or identifiable natural person, such as name, email, and identifiers.</li>
 <li><strong>Data Protection Officer (DPO):</strong> the person appointed to act as the point of contact between FS SOLUTIONS LTDA, USERS, and Brazil's National Data Protection Authority (ANPD).</li>
 <li><strong>FS SOLUTIONS LTDA:</strong> the legal entity responsible for operating and providing VoxPages, registered under CNPJ 46.858.748/0001-20, the controller of the data processed for the Account.</li>
-<li><strong>VoxPages:</strong> the free reading-tracker app for iPhone.</li>
+<li><strong>VoxPages:</strong> the free reading-tracker app for iPhone and Android.</li>
 <li><strong>USER:</strong> the person who uses VoxPages.</li>
 <li><strong>Applicable Law:</strong> the LGPD and the other rules that apply to the service. For USERS in the European Economic Area, also the General Data Protection Regulation (GDPR).</li>
 </ul>
@@ -37,7 +37,7 @@ a{color:var(--ac)}.mut{color:var(--mut)}
 <ul>
 <li><strong>Without an account</strong>, nothing from your library leaves your device. The whole app works offline, except searching the book catalog and the reading clubs.</li>
 <li><strong>With an account</strong>, your library is stored in the cloud so it syncs between devices and is not lost.</li>
-<li>VoxPages <strong>does not track</strong> you: it has no advertising, uses no cookies or usage-analytics tools, and does not record your clicks, the screens you open, or your location.</li>
+<li>VoxPages <strong>does not track</strong> you: it has no advertising, uses no cookies, and does not record your clicks, the screens you open, or your location. Also, we use no usage-analytics tools; on Android, a Google component sends technical data, as explained below (section 5).</li>
 <li><strong>Reading clubs are optional.</strong> In them, other people see only what you share or choose to show (section 15).</li>
 <li>We do not ask for or keep identity documents, address, date of birth, phone number, or payment data. The app is free.</li>
 <li>Your <strong>reviews and excerpts are private</strong>: nobody else sees them, except a review you share in a club, and they are not used for statistics, recommendations, or to train any system.</li>
@@ -62,6 +62,7 @@ a{color:var(--ac)}.mut{color:var(--mut)}
 <ul>
 <li><strong>Supabase:</strong> database and sign-in for the Account. The production database is in São Paulo, Brazil. Each account can only read and change its own data, besides what its clubs show (section 15).</li>
 <li><strong>Apple and Google:</strong> sign-in with your account. We receive the email, the name, and an identifier, never the password.</li>
+<li><strong>ML Kit (Android only):</strong> on Android, reading barcodes and text from photos uses Google's ML Kit. Images are processed on the device and are not sent. ML Kit sends Google technical information about the device and the app, an installation identifier, and performance metrics, for diagnostics and usage analytics of ML Kit itself.</li>
 <li><strong>GitHub:</strong> stores the encrypted backups (section 8) and hosts the pages of this Policy and of the Terms.</li>
 <li><strong>Hardcover:</strong> book catalog, queried through our own server function. The access key stays only on the server.</li>
 <li><strong>VoxPages collection:</strong> to answer faster, our function stores in the Supabase database the <strong>public data of the books</strong> it looks up (ISBN, title, author, page count) and a <strong>reduced copy of the cover</strong>. The collection holds no data about you, and the app only reads from it.</li>
